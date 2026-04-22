@@ -1,27 +1,25 @@
 # 🖱️ Virtual Mouse Using a Trained ML Model
 
-A virtual mouse system built using Python, OpenCV, and MediaPipe. This application enables users to control mouse movements and actions through hand gestures captured via a webcam.
+A computer vision-based virtual mouse system that enables users to control cursor movement and mouse actions using hand gestures captured through a webcam. Built using Python, OpenCV, and MediaPipe.
 
 ---
 
 ## 📌 Features
 
-- 👆 **Cursor Movement**: Track your index finger to move the mouse cursor.
-- 🤏 **Left Click**: Pinch your index finger and thumb.
-- ✊ **Right Click**: Make a closed fist.
-- 🧠 **Custom Gesture Recognition**: Train your own gestures with a custom ML model.
+* 👆 Cursor Movement using index finger tracking
+* 🤏 Left Click using pinch gesture
+* ✊ Right Click using fist gesture
+* 🧠 Custom gesture recognition using trained ML model
 
 ---
 
 ## 🧰 Tech Stack
 
-| Technology     | Purpose                                |
-|----------------|----------------------------------------|
-| Python         | Core programming language              |
-| OpenCV         | Real-time video processing             |
-| MediaPipe      | Hand landmarks and tracking            |
-| Scikit-learn   | Machine learning model training        |
-| PyAutoGUI      | Mouse control automation               |
+* Python
+* OpenCV
+* MediaPipe
+* Scikit-learn
+* PyAutoGUI
 
 ---
 
@@ -30,15 +28,14 @@ A virtual mouse system built using Python, OpenCV, and MediaPipe. This applicati
 ### 1. Clone the Repository
 
 ```bash
-git clone https://github.com/Paarth01/Virtual-Mouse-By-Training-An-ML-Model.git
-cd Virtual-Mouse-By-Training-An-ML-Model
+git clone https://github.com/codex1085/virtual-mouse-ml.git
+cd virtual-mouse-ml
 ```
 
 ### 2. Install Dependencies
 
 ```bash
 pip install -r requirements.txt
-pip install opencv-python
 ```
 
 ### 3. Run the Application
@@ -47,28 +44,41 @@ pip install opencv-python
 python main.py
 ```
 
+---
+
 ## 📁 Project Structure
 
-```bash
+```
 .
-├── dataset/  # Folder containing training data organized by gesture
-    ├── fist/  # Images for the 'fist' gesture
-    ├── index_finger/ # Images for the 'index finger' gesture
-    ├── pinch/ # Images for the 'pinch' gesture
-├── detector.py                  # Script to collect gesture data
-├── train_gesture_model.py       # Train and export ML model
-├── gesture_mouse_control.py     # Virtual mouse application
-├── gesture_model.h5             # Trained ML model
-├── requirements.txt             # Python dependencies
+├── dataset/
+│   ├── fist/
+│   ├── index_finger/
+│   ├── pinch/
+├── detector.py
+├── train_gesture_model.py
+├── gesture_mouse_control.py
+├── gesture_model.h5
+├── requirements.txt
 └── README.md
 ```
 
-## 🛠️ TODO / Future Enhancements
+---
 
-- Add GUI for gesture training
-- Improve model accuracy using deep learning
-- Support multi-hand gestures
-- Implement calibration step for better precision
+## 🛠️ Future Improvements
 
-## 🤝 Contributing
-Pull requests are welcome! For major changes, please open an issue first to discuss what you'd like to change.
+* Add GUI for gesture training
+* Improve model accuracy
+* Support multi-hand gestures
+* Add calibration system
+
+---
+
+## 🙌 Credits
+
+Original project inspired by Paarth01.
+
+---
+
+## 📌 Author
+
+Parinita Teli
